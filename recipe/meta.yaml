@@ -1,5 +1,5 @@
 {% set name = "mammoth" %}
-{% set version = "1.13.0" %}
+{% set version = "1.13.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/mammoth-{{ version }}.tar.gz
-  sha256: b359bee7bc00caba47dacc64286928133dd947917bab852eea01d0c8d8997296
+  sha256: a3f3b8e91922f3ab29b231e56df7be4a42c5a3069c603200fa3f324e02e11e70
 
 build:
   entry_points:
